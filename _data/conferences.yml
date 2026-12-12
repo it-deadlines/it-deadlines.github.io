@@ -7,70 +7,11 @@
 # tags: IT (core info theory), COMM (communications), CODING (coding theory),
 #        ML (learning/statistics)
 #
-# All dated entries verified against official sources on 2026-09-25.
+# Upcoming entries re-checked on 2026-12-11 (official sites where reachable;
+# see each note for anything taken from secondary sources).
 # Where a CFP gives a date but no time, 23:59 AoE is assumed (the usual convention).
 
 # ======================= Upcoming deadlines =======================
-
-- name: ICLR
-  year: 2027
-  type: conference
-  description: International Conference on Learning Representations
-  link: https://iclr.cc/Conferences/2027
-  deadline: ["2026-09-18 23:59", "2026-09-25 23:59"]
-  timezone: Etc/GMT+12
-  date: April 26-30, 2027
-  place: TBA (see iclr.cc)
-  tags: [ML, IT]
-  note: First deadline is the mandatory abstract; second is the full paper. Main conference Apr 26-28, workshops Apr 29-30. New reciprocal-reviewing requirement this year. Location not yet announced on iclr.cc.
-
-- name: ITW
-  year: 2027
-  type: conference
-  description: IEEE Information Theory Workshop
-  link: https://2027.ieee-itw.org/
-  deadline: ["2026-10-11 23:59"]
-  timezone: Etc/GMT+12
-  date: April 5-8, 2027
-  place: Munich, Germany
-  tags: [IT, CODING, ML]
-  note: Deadline extended from Oct 2 to Oct 11, 2026. Themed session proposals were due July 19, 2026. Acceptance Dec 15, 2026; camera-ready Jan 15, 2027.
-
-- name: DCC
-  year: 2027
-  type: conference
-  description: IEEE Data Compression Conference
-  link: https://datacompressionconference.org/
-  deadline: ["2026-10-02 23:59"]
-  timezone: America/Los_Angeles
-  date: March 23-26, 2027
-  place: Snowbird, UT, USA
-  tags: [IT, CODING]
-  note: Deadline is 11:59pm US Pacific Time (per the official CFP). Notification Nov 22, 2026; final papers due Dec 9, 2026.
-
-- name: ICC
-  year: 2027
-  type: conference
-  description: IEEE International Conference on Communications
-  link: https://icc2027.ieee-icc.org/
-  deadline: ["2026-10-02 23:59"]
-  timezone: Etc/GMT+12
-  date: May 30 - June 3, 2027
-  place: Washington, DC, USA
-  tags: [COMM, IT]
-  note: Submissions open now via EDAS per symposium track. Notification Jan 15, 2027; camera-ready Feb 19, 2027. Workshop-paper deadlines follow later; see the workshops page.
-
-- name: AISTATS
-  year: 2027
-  type: conference
-  description: International Conference on Artificial Intelligence and Statistics
-  link: https://virtual.aistats.org/Conferences/2027/CallForPapers
-  deadline: ["2026-09-29 23:59", "2026-10-06 23:59"]
-  timezone: Etc/GMT+12
-  date: May 3-6, 2027
-  place: Montreal, Canada
-  tags: [ML, IT]
-  note: First deadline is the abstract; second is the full paper (all supplementary material due with the paper).
 
 - name: ISIT
   year: 2027
@@ -82,31 +23,31 @@
   date: June 27 - July 2, 2027
   place: Sorrento, Italy
   tags: [IT, CODING, COMM, ML]
-  note: Workshop proposals due Nov 30, 2026; tutorial proposals due Feb 26, 2027. Notification Mar 27, 2027; final manuscripts due Apr 17, 2027.
+  note: Tutorial proposals due Feb 26, 2027 (workshop proposals closed Nov 30, 2026). Notification Mar 27, 2027; final manuscripts due Apr 17, 2027.
 
 - name: ICML
   year: 2027
   type: conference
   description: International Conference on Machine Learning
-  link: https://icml.cc/
-  deadline: ["TBA"]
+  link: https://icml.cc/Conferences/2027/CallForPapers
+  deadline: ["2027-01-14 23:59", "2027-01-22 23:59"]
   timezone: Etc/GMT+12
-  date: July 2027 (expected)
-  place: South America (city TBA)
+  date: July 31 - August 6, 2027
+  place: Rio de Janeiro, Brazil
   tags: [ML, IT]
-  note: Official CFP not yet posted; icml.cc lists 2027 as South America. Community trackers expect abstracts ~mid-Jan and papers ~late Jan 2027; confirm on icml.cc when announced.
+  note: First deadline is the abstract; second is the full paper. Submission site opens Jan 8, 2027; create an OpenReview account by Dec 31, 2026. ICML will announce submission-process changes by Dec 15, 2026. First-stage rejections Feb 23; final decisions May 3, 2027.
 
-- name: CISS
+- name: COLT
   year: 2027
   type: conference
-  description: 60th Annual Conference on Information Sciences and Systems
-  link: https://ciss.jhu.edu/
-  deadline: ["TBA"]
+  description: Conference on Learning Theory
+  link: https://learningtheory.org/colt2027/
+  deadline: ["2027-01-29 23:59"]
   timezone: Etc/GMT+12
-  date: March 2027
-  place: Baltimore, MD, USA (Johns Hopkins University)
-  tags: [IT, COMM, ML]
-  note: CISS 2026 was cancelled; JHU hosts the 2027 edition. Submissions historically due ~December 10 in final format. Watch the site for the CFP.
+  date: June 28 - July 2, 2027
+  place: Tokyo, Japan
+  tags: [ML, IT]
+  note: CFP gives "January 29, Anywhere on Earth" with no time; 23:59 AoE assumed. Reviews released Mar 29 (rebuttal to Apr 2); author notification by May 3, 2027.
 
 - name: ITA
   year: 2027
@@ -120,18 +61,6 @@
   tags: [IT, ML]
   note: Invitation-based; no proceedings. Listed for planning rather than a hard deadline.
 
-- name: NeurIPS Workshops
-  year: 2026
-  type: workshop
-  description: Workshops at the Conference on Neural Information Processing Systems
-  link: https://neurips.cc/Conferences/2026
-  deadline: ["TBA"]
-  timezone: Etc/GMT+12
-  date: December 2026 (workshop days)
-  place: Sydney, Australia (+ Atlanta & Paris satellites)
-  tags: [ML, IT]
-  note: Each workshop sets its own paper deadline, typically late Aug - Sep 2026. Info-theoretic ML workshops recur most years; check the accepted-workshops list for individual CFPs.
-
 - name: Allerton
   year: 2027
   type: conference
@@ -142,7 +71,7 @@
   date: September 2027 (expected)
   place: Urbana, IL, USA
   tags: [IT, COMM, ML]
-  note: CFP typically opens May 1 with a mid-June deadline (2026 cycle was June 15).
+  note: 2027 info not yet posted. CFP typically opens May 1 with a mid-June deadline (2026 cycle was June 15).
 
 - name: GLOBECOM
   year: 2027
@@ -151,12 +80,84 @@
   link: https://globecom2027.ieee-globecom.org/
   deadline: ["TBA"]
   timezone: Etc/GMT+12
-  date: December 2027 (expected)
-  place: TBA
+  date: December 12-16, 2027
+  place: Sydney, Australia
   tags: [COMM, IT]
-  note: CFP not yet out; paper deadlines historically fall in early April. Verify the 2027 site when it goes live.
+  note: Dates and city per the ComSoc event listing. CFP not yet out; paper deadlines historically fall in early April.
 
 # ============ Recently passed (kept for reference; update next cycle) ============
+
+- name: CISS
+  year: 2027
+  type: conference
+  description: 60th Annual Conference on Information Sciences and Systems
+  link: https://ciss.jhu.edu/
+  deadline: ["2026-12-06 23:59"]
+  timezone: Etc/GMT+12
+  date: March 24-26, 2027
+  place: Baltimore, MD, USA (Johns Hopkins University)
+  tags: [IT, COMM, ML]
+  note: Deadline passed (extended from Nov 30 to Dec 6, 2026, per JHU and ITSoc announcements; the CISS site itself could not be checked, so confirm any further extension there). CISS 2026 was cancelled; JHU hosts the 2027 edition.
+
+- name: ICC
+  year: 2027
+  type: conference
+  description: IEEE International Conference on Communications
+  link: https://icc2027.ieee-icc.org/
+  deadline: ["2026-10-02 23:59"]
+  timezone: Etc/GMT+12
+  date: May 30 - June 3, 2027
+  place: Washington, DC, USA
+  tags: [COMM, IT]
+  note: Main-track deadline passed. Notification Jan 15, 2027; camera-ready Feb 19, 2027. Workshop-paper deadlines are set per workshop; see the workshops page.
+
+- name: AISTATS
+  year: 2027
+  type: conference
+  description: International Conference on Artificial Intelligence and Statistics
+  link: https://virtual.aistats.org/Conferences/2027/CallForPapers
+  deadline: ["2026-09-29 23:59", "2026-10-06 23:59"]
+  timezone: Etc/GMT+12
+  date: May 3-6, 2027
+  place: Montreal, Canada
+  tags: [ML, IT]
+  note: Deadlines passed (abstract Sep 29, full paper Oct 6, 2026).
+
+- name: ITW
+  year: 2027
+  type: conference
+  description: IEEE Information Theory Workshop
+  link: https://2027.ieee-itw.org/
+  deadline: ["2026-10-11 23:59"]
+  timezone: Etc/GMT+12
+  date: April 5-8, 2027
+  place: Munich, Germany
+  tags: [IT, CODING, ML]
+  note: Deadline passed (extended from Oct 2 to Oct 11, 2026). Acceptance Dec 15, 2026; camera-ready Jan 15, 2027.
+
+- name: DCC
+  year: 2027
+  type: conference
+  description: IEEE Data Compression Conference
+  link: https://datacompressionconference.org/
+  deadline: ["2026-10-02 23:59"]
+  timezone: America/Los_Angeles
+  date: March 23-26, 2027
+  place: Snowbird, UT, USA
+  tags: [IT, CODING]
+  note: Deadline passed (11:59pm US Pacific). Notification Nov 22, 2026; final papers due Dec 9, 2026.
+
+- name: ICLR
+  year: 2027
+  type: conference
+  description: International Conference on Learning Representations
+  link: https://iclr.cc/Conferences/2027
+  deadline: ["2026-09-18 23:59", "2026-09-25 23:59"]
+  timezone: Etc/GMT+12
+  date: April 26-30, 2027
+  place: TBA (see iclr.cc)
+  tags: [ML, IT]
+  note: Deadlines passed (abstract Sep 18, full paper Sep 25, 2026). Main conference Apr 26-28, workshops Apr 29-30.
 
 - name: NeurIPS
   year: 2026
@@ -168,19 +169,7 @@
   date: December 6-12, 2026
   place: Sydney, Australia (+ Atlanta & Paris satellites)
   tags: [ML, IT]
-  note: Main-track deadlines passed (abstract May 4, paper May 6). Notification Sep 24, 2026. See the NeurIPS Workshops entry for still-open workshop CFPs.
-
-- name: Allerton
-  year: 2026
-  type: conference
-  description: Allerton Conference on Communication, Control, and Computing
-  link: https://allerton.csl.illinois.edu/
-  deadline: ["2026-06-15 23:59"]
-  timezone: Etc/GMT+12
-  date: September 15-18, 2026
-  place: Urbana, IL, USA (NCSA, UIUC)
-  tags: [IT, COMM, ML]
-  note: Deadline passed (extended from June 8). Final manuscripts due Sep 25, 2026.
+  note: Deadlines passed (abstract May 4, paper May 6). Workshop CFPs (late Aug - Sep 2026) have also closed.
 
 - name: ISITA
   year: 2026
@@ -193,18 +182,6 @@
   place: Okinawa, Japan
   tags: [IT, CODING]
   note: Deadline passed (extended from Apr 28). Biennial (even years); next edition expected 2028.
-
-- name: ITW
-  year: 2026
-  type: conference
-  description: IEEE Information Theory Workshop
-  link: https://2026.ieee-itw.org/
-  deadline: ["2026-05-10 23:59"]
-  timezone: Etc/GMT+12
-  date: November 10-13, 2026
-  place: Tempe, AZ, USA
-  tags: [IT, CODING, ML]
-  note: Deadline passed (extended from May 3). First ITW with a student paper award.
 
 # ======================= Journal special issues =======================
 # Regular journals (IEEE Trans. Inf. Theory, etc.) accept rolling submissions and
